@@ -1,0 +1,110 @@
+.poster-detail-over {
+    top: 0px;
+    left: 0;
+    padding: 0;
+  }
+  
+  .titulo {
+    font-family: "PocketMonk-15ze";
+    font-weight: bold;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 3px 3px #3466af;
+  
+    width: 100%;
+    position: absolute;
+    padding: 8px 8px 40px 20px;
+  
+    background: -moz-linear-gradient(
+      top,
+      rgba(0, 0, 0, 0.65) 0%,
+      rgba(0, 0, 0, 0) 100%
+    ); /* FF3.6-15 */
+    background: -webkit-linear-gradient(
+      top,
+      rgba(0, 0, 0, 0.65) 0%,
+      rgba(0, 0, 0, 0) 100%
+    ); /* Chrome10-25,Safari5.1-6 */
+    background: linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.65) 0%,
+      rgba(0, 0, 0, 0) 100%
+    ); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#a6000000', endColorstr='#00000000',GradientType=0 ); /* IE6-9 */
+  }
+  
+  .titulo h1 {
+    position: absolute;
+    top: 28px;
+    left: 5px;
+  }
+  
+  .card-poke {
+    height: 210px;
+  }
+  
+  .poke-name {
+    position: relative;
+    top: 15px;
+  }
+  
+  ion-toolbar {
+    --background: none !important;
+    background-image: url("../../../assets/img/poke_blue_bg.jpg");
+    --opacity: 1;
+  }
+  
+  ion-thumbnail {
+    --border-radius: 0px;
+    border: 0;
+    height: auto;
+  }
+  
+  ion-card {
+    --background: rgba(100, 100, 200, 0.9);
+    ion-card-content {
+      color: #f2f2f2;
+      font-weight: 500;
+    }
+  
+    ion-card-subtitle {
+      color: rgba(244, 245, 248, 0.8);
+    }
+  }
+  
+  ion-chip {
+    text-transform: capitalize;
+  }
+  
+  .with-shadow {
+    box-shadow: 0 0 20px 8px rgba(255, 252, 240, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    img {
+      height: 9rem;
+    }
+  }
+  
+  ion-thumbnail {
+    --border-radius: 10px;
+  }
+  
+  ion-item {
+    --background: rgba(100, 100, 200, 0.9);
+    border-radius: 20px;
+    padding: 3px;
+    color: #f9f4ce;
+    text-transform: capitalize;
+    letter-spacing: 2px;
+  }
+  
+  .list-md,
+  .list-ios {
+    background: none !important;
+  }
+  
+  .chip-img{
+    height: 24px;
+    width: auto;
+  }

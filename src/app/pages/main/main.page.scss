@@ -1,0 +1,87 @@
+ion-header {
+  ion-toolbar {
+    --background: rgba(200, 0, 0, 0.5);
+  }
+  h4 {
+    font-weight: bold;
+    font-size: 2rem;
+    color: #ffcb05;
+    letter-spacing: 2px;
+    text-shadow: 2px 3px 3px #3466af;
+  }
+  .titles {
+    padding: 0 2rem;
+  }
+  ion-searchbar {
+    --background: rgba(0, 0, 0, 0.04);
+    --box-shadow: none;
+    --border-radius: 6px;
+  }
+  img {
+    transform: scale(1.2, 1.2);
+    opacity: 0.8;
+    position: absolute;
+    top: -130px;
+    mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0));
+    z-index: 9;
+  }
+  ion-icon {
+    font-size: 1.8rem;
+  }
+  .shadow{
+    box-shadow: 3px 1px 3px rgba(52, 102, 175, 0.6);
+    border-radius: 50%;
+  }
+}
+
+ion-content {
+  ion-card {
+    overflow: visible;
+    height: 120px;
+    box-shadow: none;
+    border-radius: 8px;
+    margin: 26px 0;
+
+    ion-col {
+      ion-img {
+        position: relative;
+        bottom: 10px;
+        width: 100px;
+      }
+    }
+
+    .mask {
+      img {
+        width: 240px;
+        position: absolute;
+        bottom: 0px;
+        left: 140px;
+        mask-image: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.3),
+          rgba(0, 0, 0, 0)
+        );
+      }
+    }
+
+    ion-badge {
+      margin-top: 8px;
+      margin-right: 6px;
+      background: rgba(0, 0, 0, 0.1);
+      border-radius: 16px;
+      padding: 4px 8px;
+    }
+
+    ion-card-title {
+      font-weight: 600;
+      letter-spacing: 0.1rem;
+      font-size: 1.6rem;
+    }
+
+    .no {
+      color: rgba(0, 0, 0, 0.66);
+      font-weight: bold;
+      font-size: medium;
+    }
+  }
+}

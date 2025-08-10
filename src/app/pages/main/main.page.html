@@ -1,0 +1,58 @@
+<ion-header class="ion-no-border">
+  <img src="assets/pokeball.png" />
+  <ion-toolbar>
+    <ion-buttons slot="end">
+      <ion-button color="yellow" (click)="searchPokemon()">
+        <ion-icon name="search-circle-outline" class="shadow"></ion-icon>
+      </ion-button>
+      <ion-button color="yellow" routerLink="/author">
+        <ion-icon name="person-circle-outline" class="shadow"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+    <ion-title class="titles">
+      <h4 class="poke-font">Pokédex JT</h4>
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content fullscreen="true">
+  @if(loaded){
+  <div class="ion-padding-horizontal">
+    @for(pokemon of pokemonList; track $index){
+    <ion-card [color]="pokemon.color" (click)="goToDetail(pokemon)">
+      <div class="mask">
+        <img src="assets/pokeball.png" />
+      </div>
+      <ion-card-content>
+        <ion-row>
+          <ion-col size="8">
+            <ion-card-subtitle class="no">#{{$index+1}}</ion-card-subtitle>
+            <ion-card-title class="poke-font"
+              >{{pokemon.name | uppercase}}</ion-card-title>
+            <ion-card-subtitle>
+              @for(type of pokemon.types; track $index){
+              <ion-badge color="secondary">
+                <ion-icon [name]="getIconByType(type.type.name)"></ion-icon>
+                {{ type.type.name | uppercase }}
+              </ion-badge>
+              }
+            </ion-card-subtitle>
+          </ion-col>
+          <ion-col size="4">
+            <ion-img [src]="pokemon.sprites.front_default"></ion-img>
+          </ion-col>
+        </ion-row>
+      </ion-card-content>
+    </ion-card>
+    }
+  </div>
+  }
+  <ion-infinite-scroll threshold="100px" (ionInfinite)="loadMore($event)">
+    <ion-infinite-scroll-content
+      loadingSpinner="bubbles"
+      loadingText="Cargando más Pokémon...">
+    </ion-infinite-scroll-content>
+  </ion-infinite-scroll>
+
+  <app-skeleton [loaded]="loaded" />
+</ion-content>

@@ -1,0 +1,99 @@
+<ion-content>
+  <ion-label color="official" class="titulo">
+      POKÉMON DETAILS
+  </ion-label>
+  <img [src]="backdrop" alt="{{ data.types[0].type.name }}" />
+  <ion-grid>
+    <ion-row>
+      <ion-col size="4" class="poster-detail-over">
+        <ion-card class="with-shadow">
+          <img [src]="data.sprites.front_default" alt="{{ data.name }}" />
+        </ion-card>
+      </ion-col>
+      <ion-col size="8">
+        <ion-item lines="none">
+          <ion-thumbnail slot="start">
+            <ion-img alt="{{ data.types[0].type.name }}" src="{{ catImg }}" />
+          </ion-thumbnail>
+          @if(catImg2){
+          <ion-thumbnail>
+            <ion-img alt="{{ data.types[0].type.name }}" src="{{ catImg2 }}" />
+          </ion-thumbnail>
+          }
+        </ion-item>
+        <ion-item lines="none">
+          <ion-label class="poke-font">
+            <h1>
+              {{ data.name | uppercase }}
+            </h1>
+          </ion-label>
+          <ion-badge slot="end" color="official">
+            #{{ data.id }}
+          </ion-badge>
+        </ion-item>
+      </ion-col>
+    </ion-row>
+  </ion-grid>
+
+  <ion-card>
+    <ion-card-header>
+      <ion-card-subtitle class="poke-font"
+        ><h3>Description</h3>
+      </ion-card-subtitle>
+    </ion-card-header>
+    <ion-card-content>
+      <ion-label>{{ data.description | slice : 0 : oculto }}</ion-label>
+      <ion-label
+        color="light-goldenrod-yellow"
+        (click)="oculto = 5000"
+        *ngIf="oculto !== 5000"
+        >... Show more!</ion-label
+      >
+    </ion-card-content>
+    <ion-card-content>
+      <ion-card-subtitle class="poke-font">
+        <h3>Measures</h3>
+      </ion-card-subtitle>
+    </ion-card-content>
+
+  <ion-card-content>
+    <ion-chip>
+      <ion-label color="official">
+        <img src="assets/icon/measure.png" alt="Height" class="chip-img"> {{ data.height/10 }} mts
+      </ion-label>
+    </ion-chip>
+    <ion-chip>
+      <ion-label color="official">
+        <img src="assets/icon/weight.png" alt="Height" class="chip-img"> {{ data.weight/10 }} kgs
+      </ion-label>
+    </ion-chip>
+  </ion-card-content>
+
+    @if(data.abilities.length > 0){
+      <ion-card-content>
+        <ion-card-subtitle class="poke-font"><h3></h3>Abilities</ion-card-subtitle>
+        @for (ability of data.abilities; track $index) {
+          <ion-chip mode="ios" outline="true">
+            <ion-icon name="information-circle-outline"></ion-icon>
+            <ion-label color="official">{{ability.ability.name}}</ion-label>
+          </ion-chip>
+        }
+      </ion-card-content>
+    }
+  </ion-card>
+</ion-content>
+
+<ion-footer>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-button
+        (click)="onClose()"
+        color="official"
+        fill="outline"
+        shape="round">
+        <ion-icon slot="start" name="chevron-back-circle-outline"></ion-icon>
+        <ion-label>Back</ion-label>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-footer>

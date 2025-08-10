@@ -1,0 +1,212 @@
+// For information on how to create your own theme, please see:
+// http://ionicframework.com/docs/theming/
+
+:root {
+	--ion-color-red: #D32F2F;
+	--ion-color-red-rgb: 211,47,47;
+	--ion-color-red-contrast: #ffffff;
+	--ion-color-red-contrast-rgb: 255,255,255;
+	--ion-color-red-shade: #ba2929;
+	--ion-color-red-tint: #d74444;
+
+    --ion-color-blue: #1976D2;
+	--ion-color-blue-rgb: 25,118,210;
+	--ion-color-blue-contrast: #ffffff;
+	--ion-color-blue-contrast-rgb: 255,255,255;
+	--ion-color-blue-shade: #1668b9;
+	--ion-color-blue-tint: #3084d7;
+
+    --ion-color-yellow: #FBC02D;
+	--ion-color-yellow-rgb: 251,192,45;
+	--ion-color-yellow-contrast: #000000;
+	--ion-color-yellow-contrast-rgb: 0,0,0;
+	--ion-color-yellow-shade: #dda928;
+	--ion-color-yellow-tint: #fbc642;
+
+    --ion-color-green: #388E3C;
+	--ion-color-green-rgb: 56,142,60;
+	--ion-color-green-contrast: #000000;
+	--ion-color-green-contrast-rgb: 0,0,0;
+	--ion-color-green-shade: #317d35;
+	--ion-color-green-tint: #4c9950;
+
+    --ion-color-black: #212121;
+	--ion-color-black-rgb: 33,33,33;
+	--ion-color-black-contrast: #ffffff;
+	--ion-color-black-contrast-rgb: 255,255,255;
+	--ion-color-black-shade: #1d1d1d;
+	--ion-color-black-tint: #373737;
+
+    --ion-color-brown: #8D6E63;
+	--ion-color-brown-rgb: 141,110,99;
+	--ion-color-brown-contrast: #ffffff;
+	--ion-color-brown-contrast-rgb: 255,255,255;
+	--ion-color-brown-shade: #7c6157;
+	--ion-color-brown-tint: #987d73;
+
+    --ion-color-purple: #7B1FA2;
+	--ion-color-purple-rgb: 123,31,162;
+	--ion-color-purple-contrast: #ffffff;
+	--ion-color-purple-contrast-rgb: 255,255,255;
+	--ion-color-purple-shade: #6c1b8f;
+	--ion-color-purple-tint: #8835ab;
+
+	--ion-color-gray: #B0BEC5;
+	--ion-color-gray-rgb: 176,190,197;
+	--ion-color-gray-contrast: #000000;
+	--ion-color-gray-contrast-rgb: 0,0,0;
+	--ion-color-gray-shade: #9ba7ad;
+	--ion-color-gray-tint: #b8c5cb;
+
+    --ion-color-white: #f2f2f2;
+	--ion-color-white-rgb: 242,242,242;
+	--ion-color-white-contrast: #000000;
+	--ion-color-white-contrast-rgb: 0,0,0;
+	--ion-color-white-shade: #d5d5d5;
+	--ion-color-white-tint: #f3f3f3;
+
+    --ion-color-pink: #F50057;
+	--ion-color-pink-rgb: 245,0,87;
+	--ion-color-pink-contrast: #000000;
+	--ion-color-pink-contrast-rgb: 0,0,0;
+	--ion-color-pink-shade: #d8004d;
+	--ion-color-pink-tint: #f61a68;
+
+	--ion-color-crimson: #DC143C;
+	--ion-color-crimson-rgb: 220,20,60;
+	--ion-color-crimson-contrast: #ffffff;
+	--ion-color-crimson-contrast-rgb: 255,255,255;
+	--ion-color-crimson-shade: #c21235;
+	--ion-color-crimson-tint: #e02c50;
+
+	--ion-color-sylveon: #f59bad;
+	--ion-color-sylveon-rgb: 245,155,173;
+	--ion-color-sylveon-contrast: #000000;
+	--ion-color-sylveon-contrast-rgb: 0,0,0;
+	--ion-color-sylveon-shade: #d88898;
+	--ion-color-sylveon-tint: #f6a5b5;
+
+	--ion-color-official: #FFCB05;
+	--ion-color-official-rgb: 255,203,5;
+	--ion-color-official-contrast: #000000;
+	--ion-color-official-contrast-rgb: 0,0,0;
+	--ion-color-official-shade: #e0b304;
+	--ion-color-official-tint: #ffd01e;
+}
+
+.ion-color-red {
+	--ion-color-base: var(--ion-color-red);
+	--ion-color-base-rgb: var(--ion-color-red-rgb);
+	--ion-color-contrast: var(--ion-color-red-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-red-contrast-rgb);
+	--ion-color-shade: var(--ion-color-red-shade);
+	--ion-color-tint: var(--ion-color-red-tint);
+}
+
+.ion-color-blue {
+	--ion-color-base: var(--ion-color-blue);
+	--ion-color-base-rgb: var(--ion-color-blue-rgb);
+	--ion-color-contrast: var(--ion-color-blue-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-blue-contrast-rgb);
+	--ion-color-shade: var(--ion-color-blue-shade);
+	--ion-color-tint: var(--ion-color-blue-tint);
+}
+
+.ion-color-yellow {
+	--ion-color-base: var(--ion-color-yellow);
+	--ion-color-base-rgb: var(--ion-color-yellow-rgb);
+	--ion-color-contrast: var(--ion-color-yellow-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-yellow-contrast-rgb);
+	--ion-color-shade: var(--ion-color-yellow-shade);
+	--ion-color-tint: var(--ion-color-yellow-tint);
+}
+
+.ion-color-green {
+	--ion-color-base: var(--ion-color-green);
+	--ion-color-base-rgb: var(--ion-color-green-rgb);
+	--ion-color-contrast: var(--ion-color-green-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-green-contrast-rgb);
+	--ion-color-shade: var(--ion-color-green-shade);
+	--ion-color-tint: var(--ion-color-green-tint);
+}
+
+.ion-color-black {
+	--ion-color-base: var(--ion-color-black);
+	--ion-color-base-rgb: var(--ion-color-black-rgb);
+	--ion-color-contrast: var(--ion-color-black-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-black-contrast-rgb);
+	--ion-color-shade: var(--ion-color-black-shade);
+	--ion-color-tint: var(--ion-color-black-tint);
+}
+
+.ion-color-brown {
+	--ion-color-base: var(--ion-color-brown);
+	--ion-color-base-rgb: var(--ion-color-brown-rgb);
+	--ion-color-contrast: var(--ion-color-brown-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-brown-contrast-rgb);
+	--ion-color-shade: var(--ion-color-brown-shade);
+	--ion-color-tint: var(--ion-color-brown-tint);
+}
+
+.ion-color-purple {
+	--ion-color-base: var(--ion-color-purple);
+	--ion-color-base-rgb: var(--ion-color-purple-rgb);
+	--ion-color-contrast: var(--ion-color-purple-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-purple-contrast-rgb);
+	--ion-color-shade: var(--ion-color-purple-shade);
+	--ion-color-tint: var(--ion-color-purple-tint);
+}
+
+.ion-color-gray {
+	--ion-color-base: var(--ion-color-gray);
+	--ion-color-base-rgb: var(--ion-color-gray-rgb);
+	--ion-color-contrast: var(--ion-color-gray-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-gray-contrast-rgb);
+	--ion-color-shade: var(--ion-color-gray-shade);
+	--ion-color-tint: var(--ion-color-gray-tint);
+}
+
+.ion-color-white {
+	--ion-color-base: var(--ion-color-white);
+	--ion-color-base-rgb: var(--ion-color-white-rgb);
+	--ion-color-contrast: var(--ion-color-white-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-white-contrast-rgb);
+	--ion-color-shade: var(--ion-color-white-shade);
+	--ion-color-tint: var(--ion-color-white-tint);
+}
+
+.ion-color-pink {
+	--ion-color-base: var(--ion-color-pink);
+	--ion-color-base-rgb: var(--ion-color-pink-rgb);
+	--ion-color-contrast: var(--ion-color-pink-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-pink-contrast-rgb);
+	--ion-color-shade: var(--ion-color-pink-shade);
+	--ion-color-tint: var(--ion-color-pink-tint);
+}
+
+.ion-color-crimson {
+	--ion-color-base: var(--ion-color-crimson);
+	--ion-color-base-rgb: var(--ion-color-crimson-rgb);
+	--ion-color-contrast: var(--ion-color-crimson-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-crimson-contrast-rgb);
+	--ion-color-shade: var(--ion-color-crimson-shade);
+	--ion-color-tint: var(--ion-color-crimson-tint);
+}
+
+.ion-color-sylveon {
+	--ion-color-base: var(--ion-color-sylveon);
+	--ion-color-base-rgb: var(--ion-color-sylveon-rgb);
+	--ion-color-contrast: var(--ion-color-sylveon-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-sylveon-contrast-rgb);
+	--ion-color-shade: var(--ion-color-sylveon-shade);
+	--ion-color-tint: var(--ion-color-sylveon-tint);
+}
+
+.ion-color-official {
+	--ion-color-base: var(--ion-color-official);
+	--ion-color-base-rgb: var(--ion-color-official-rgb);
+	--ion-color-contrast: var(--ion-color-official-contrast);
+	--ion-color-contrast-rgb: var(--ion-color-official-contrast-rgb);
+	--ion-color-shade: var(--ion-color-official-shade);
+	--ion-color-tint: var(--ion-color-official-tint);
+}

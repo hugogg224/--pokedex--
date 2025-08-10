@@ -1,0 +1,36 @@
+.image-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #DC143C;
+    // background-color: #f59bad; //rosado
+}
+
+.profile-pic {
+    border-radius: 95%;
+    height: 24vh;
+    padding: 6px;
+}
+
+.profileCard {
+    border-radius: 20px;
+    color: #212121;
+    font-weight: 300;
+    margin-bottom: 2px;
+}
+
+ion-img{
+    margin-inline-end: 32px;
+}
+
+.abilities{
+    border-radius: 8px;
+}
+
+.title{
+    font-family: "PocketMonk-15ze";
+    font-weight: bold;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    text-shadow: 2px 3px 3px #3466af;
+}
